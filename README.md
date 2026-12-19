@@ -1,51 +1,37 @@
-### Hi there ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I'm Mujeeb-ur-Rahman
+### Hi, I'm Mujeeb ur Rahman 👋
 
-## I'm FullStack Web Developer!
+**Senior Full-Stack & AI Integration Engineer** · Karachi, Pakistan · Open to full-time remote roles
 
+I build web and mobile products with AI in them and ship them end to end: database, API, UI, tests and deployment.
 
-<!--
-**Mujeeb4582/Mujeeb4582** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ... -->
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Mujeeb4582&label=Profile%20views&color=0e75b6&style=flat" alt="Mujeeb4582" /> </p>
-<p align="left"> <a href="https://twitter.com/Mujeebu93992980" target="blank"><img src="https://img.shields.io/twitter/follow/Mujeeb?logo=twitter&style=for-the-badge" alt="Mujeeburrahman" /></a> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Mujeeb4582&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
 ---
 
+#### What I'm working on
 
+- **AcceliDx** (health-tech startup, sole developer): a women's health app on web, Android and iOS (Next.js, Expo, Supabase), with Postgres row-level security checked by pgTAP tests on every run.
+- A smart-mirror voice coach on the OpenAI Realtime API over WebRTC, with barge-in, wake-word listening, and face and voice sign-in through a FastAPI service.
+- Most of this work lives in private organisation repos, so my contribution graph shows far more than the public repos here.
 
-- 🌱 Crafting scalable, cross-platform solutions with React, React Native, Next.js, and AWS, powered by PostgreSQL and Firebase for seamless, real-time performance.
-- 👯 I’m looking to collaborate with other content creator
-- 🤔 I’m looking for help with someone who needs help
-- 📫 How to reach me: **mujeeburahman4582@gmail.com**
-- ⚡ Fun fact: I love to play badminton and want to know about new technology
-- 🥅 2024 Goal: Secure an international role as a Full-Stack Web Developer with a cutting-edge tech company.
+#### Before that
 
+- **Wonder Crafts** (2023–2026): 5 products across real estate, media and marketing, including Buildable (AI real-estate automation), LSTN (AI transcription) and the WellShared Chrome extension.
+- React Native apps for a ride-hailing service and for Saudi Arabia's Ministry of Investment.
 
---- 
+#### Stack
 
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="#">
-  <img height="160px" align="center" src="https://github-readme-stats.vercel.app/api?username=Mujeeb4582&show_icons=true&theme=cobalt&layout=compact" />
-</a>
-
-<a href="#">
-  <img height="160px" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mujeeb4582&langs_count=8&theme=cobalt&layout=compact" />
-</a>
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui, Redux, Zustand
+- **Mobile:** React Native, Expo
+- **Backend:** Node.js, Express, FastAPI, GraphQL (Hasura), REST
+- **Data:** PostgreSQL, Supabase (RLS, pgvector), Firebase, MongoDB
+- **AI:** OpenAI API, OpenAI Realtime (WebRTC voice), Whisper, Gemini, Langfuse
+- **Testing:** Vitest, Playwright, Cypress, pgTAP
+- **DevOps:** Docker, GitHub Actions, Vercel, Hetzner, Dokploy, AWS
 
 ---
 
-### Connect with me:
+#### Connect
 
-<a href="https://www.linkedin.com/in/mujeeb-ur-rahman-54268011a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Linkeden-Mujeeb-profile" height="20" width="30" /></a>
-<a href="https://www.hackerrank.com/rumi17825" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank-Mujeeb-Profile" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/rumi1w8ry" target="blank"><img align="center" src="icons8-geeksforgeeks-96.svg" alt="GeeksforGeeks-Mujeeb-Profile" height="30" width="40" /></a>
-
----
+[Portfolio](https://mujeeb-portfolio-v1.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/rahman-mujeeb/) · [Wellfound](https://wellfound.com/u/mujeeb-rrahman) · mujeeburahman4582@gmail.com
